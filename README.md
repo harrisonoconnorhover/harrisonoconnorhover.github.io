@@ -14,7 +14,7 @@ Open [localhost:4198](http://127.0.0.1:4198/). Check the project notes, Resume l
 
 ## Public resume
 
-The experience and skills in `index.html` follow the approved September 24 GTM Engineering resume. Preserve contribution language, timeframes, and independent-project boundaries when editing.
+The experience and skills in `index.html` follow the approved November 30 GTM Engineering resume. Preserve contribution language, timeframes, and independent-project boundaries when editing.
 
 `assets/Harrison_OConnor-Hoover_Resume.pdf` is a public derivative. It omits phone, email, and location; it is not the private application master. The private DOCX/PDF pair and submitted application copies stay outside this repository.
 

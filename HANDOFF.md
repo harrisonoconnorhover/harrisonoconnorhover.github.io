@@ -2,32 +2,31 @@
 
 ## Finished
 
-- Reduced selected work to three project links and one evidence link.
-- Moved the intact project notes below the resume.
-- Removed full-screen hero sizing, tightened introductory spacing, and made experience entries reveal on first visibility.
+- Updated the homepage and public résumé with the six current AxisCare bullets.
+- Added a short introduction, described each independent project, and simplified profile links.
+- Adjusted typography, spacing, and link focus styling for desktop and phone screens.
 
 ## Try It
 
-Open [harrisonoconnorhoover.com](https://harrisonoconnorhoover.com/). Scroll slightly to see experience; use the evidence link for project details.
+Open `index.html` in a browser. Follow Experience, Download resume (PDF), and Project walkthroughs.
 
 ## Checks
 
-- Playwright passed at 1440×900, 1366×768, 390×844, 375×667, and 320×568: first role visible after 120px scrolling, no horizontal overflow or browser errors.
-- Resume and evidence anchors, valid PDF response, reduced motion, and JavaScript-disabled rendering passed.
-- Resume and project notes retained verbatim; project URLs and PDF unchanged.
-- JavaScript syntax and `git diff --check` passed. No build step.
-- GitHub Pages built `25610ac`; live desktop and phone checks passed with HTTP 200, working PDF, visible experience, and no browser errors or overflow.
+- Chrome at 1280, 390, and 320 pixels showed no horizontal overflow or browser errors. Internal navigation and the PDF download worked.
+- The public PDF fits one page, contains all six current AxisCare bullets, and omits private contact details. Visually reviewed the rendered PDF.
+- Confirmed project destinations and deep-link targets. GitHub’s API confirmed three document paths after transient web errors. LinkedIn restricted automated profile verification.
+- JavaScript syntax and Git whitespace checks passed.
 
 ## Decisions
 
-- Put experience immediately after the compact introduction.
-- Keep detailed project evidence accessible after the resume.
+- Kept the compact project list above experience, with the longer walkthroughs below it.
+- Regenerated the public PDF from the site’s résumé builder to preserve the public contact policy.
 
 ## Remaining
 
-- None for this layout request.
+- Public release awaits Harrison’s approval.
 
 ## Review First
 
-- `index.html`: compact selected work and section order.
-- `style.css` and `script.js`: spacing and first-visible experience reveal.
+- `index.html` for introduction and AxisCare results.
+- `assets/Harrison_OConnor-Hoover_Resume.pdf` for the public download.

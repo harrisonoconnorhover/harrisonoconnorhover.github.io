@@ -3,10 +3,11 @@ html {
 }
 
 :root {
-  --ink: #333;
-  --muted: #666;
-  --line: #ddd;
-  --link: #00e;
+  --ink: #182927;
+  --muted: #52645e;
+  --line: #cdd8d0;
+  --link: #155f50;
+  --paper: #fafbf7;
 }
 
 * {
@@ -16,6 +17,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
+  background: var(--paper);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.6;
@@ -23,6 +25,12 @@ body {
 
 a {
   color: var(--link);
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
 }
 
 .top-anchor {
@@ -34,7 +42,7 @@ a {
   position: absolute;
   top: -4rem;
   left: 1rem;
-  z-index: 10;
+  z-index: 30;
   padding: 0.65rem 0.8rem;
   background: #fff;
   color: var(--ink);
@@ -47,7 +55,7 @@ a {
 
 .site-header,
 main {
-  width: min(800px, calc(100% - 2rem));
+  width: min(920px, calc(100% - 3rem));
   margin-inline: auto;
 }
 
@@ -58,47 +66,77 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 2.5rem 0 1rem;
-  background: #fff;
+  padding: 1.25rem 0;
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
 
 .wordmark {
-  font-family: monospace;
-  font-weight: bold;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
 }
 
-.resume-jump {
-  font-family: monospace;
-  font-size: 0.8rem;
+.resume-jump, .social-links {
+  font-size: 0.9rem;
 }
 
 .hero {
-  padding: clamp(2rem, 4vh, 3rem) 0 2.5rem;
+  padding: clamp(2rem, 4vw, 3.25rem) 0 1.75rem;
 }
 
 h1 {
-  max-width: 620px;
-  margin: 0 0 1rem;
-  font-size: clamp(2.25rem, 5vw, 3.75rem);
-  line-height: 1.1;
+  margin: 0;
+  font-size: clamp(2.9rem, 6vw, 4.75rem);
+  letter-spacing: -0.055em;
+  line-height: 1.05;
 }
 
-.work-links,
-.social-links {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.15rem;
+.intro {
+  max-width: 56ch;
+  margin: 0.75rem 0 1.6rem;
+  font-size: clamp(1.05rem, 2vw, 1.22rem);
+  line-height: 1.5;
 }
 
 .work-links {
-  margin-bottom: 1.5rem;
-  max-width: 620px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 1.5rem;
+  row-gap: 0.5rem;
+}
+
+.work-links h2, .work-notes-link {
+  grid-column: 1 / -1;
+}
+
+.work-links a span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: normal;
+}
+
+.work-links a:has(span) {
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.work-links a:has(span):hover {
+  text-decoration: underline;
 }
 
 .work-notes-link {
+  justify-self: start;
   font-size: 0.9rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.15rem;
+  margin-top: 0.65rem;
 }
 
 .project-notes {
@@ -137,9 +175,8 @@ h1 {
 .work-links h2 {
   margin: 0 0 0.35rem;
   color: var(--muted);
-  font-family: monospace;
-  font-size: 0.8rem;
-  font-weight: normal;
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .work-links a,
@@ -149,7 +186,7 @@ h1 {
 
 .resume {
   scroll-margin-top: 5.5rem;
-  padding: 2rem 0 clamp(7rem, 18vh, 11rem);
+  padding: 1.75rem 0 3.5rem;
   border-top: 1px solid var(--line);
 }
 
@@ -163,10 +200,8 @@ h1 {
 
 .resume-heading h2 {
   margin: 0;
-  font-family: monospace;
-  font-size: 0.85rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 1.5rem;
+  letter-spacing: -0.025em;
 }
 
 .resume-heading a {
@@ -176,12 +211,12 @@ h1 {
 .resume-list {
   display: flex;
   flex-direction: column;
-  gap: clamp(5rem, 12vh, 8rem);
+  gap: 2.75rem;
 }
 
 .resume-entry {
   display: grid;
-  grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+  grid-template-columns: minmax(0, 28fr) minmax(0, 72fr);
 }
 
 .resume-meta {
@@ -197,7 +232,7 @@ h1 {
 }
 
 .resume-meta h3 {
-  letter-spacing: 0.08em;
+  letter-spacing: -0.01em;
 }
 
 .resume-meta p,
@@ -257,7 +292,7 @@ h1 {
 @media (max-width: 700px) {
   .site-header,
   main {
-    width: min(100% - 2rem, 800px);
+    width: calc(100% - 2.25rem);
   }
 
   .site-header {
@@ -265,20 +300,36 @@ h1 {
   }
 
   .hero {
-    padding: 2rem 0 2.5rem;
+    padding: 1.75rem 0 1.5rem;
   }
 
   .resume {
     scroll-margin-top: 4.5rem;
   }
 
-  .resume-heading {
-    align-items: flex-start;
-    flex-direction: column;
+  .work-links {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+
+  .work-links a:has(span) {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.65rem;
+    padding: 0.32rem 0;
+  }
+
+  .work-links a span {
+    text-align: right;
+  }
+
+  .work-notes-link {
+    margin-top: 0.35rem;
   }
 
   .resume-list {
-    gap: 5.5rem;
+    gap: 2.5rem;
   }
 
   .resume-entry {

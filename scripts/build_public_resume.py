@@ -63,8 +63,8 @@ story = [
               '<link href="https://github.com/harrisonoconnorhover" color="#0000ee">GitHub</link> | '
               '<link href="https://www.linkedin.com/in/harrison-o-810b6322b/" color="#0000ee">LinkedIn</link>', links),
     Paragraph("<b>GTM Engineering and Revenue Systems</b>", body),
-    Paragraph("GTM Engineer with 4+ years building CRM automation, API integrations, and AI-assisted workflows. "
-              "Own 20+ production HubSpot systems, with Salesforce consulting across 15 B2B client accounts.", body),
+    Paragraph("GTM engineer with 4+ years across revenue systems and sales operations. Build HubSpot integrations "
+              "and AI-assisted workflows at AxisCare. Previously configured Salesforce for 15 B2B client accounts.", body),
     Paragraph("PROFESSIONAL EXPERIENCE", heading),
 ]
 
