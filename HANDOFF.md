@@ -16,6 +16,7 @@ Open `index.html` in a browser. Follow Experience, Download resume (PDF), and Pr
 - The public PDF fits one page, contains all six current AxisCare bullets, and omits private contact details. Visually reviewed the rendered PDF.
 - Confirmed project destinations and deep-link targets. GitHub’s API confirmed three document paths after transient web errors. LinkedIn restricted automated profile verification.
 - JavaScript syntax and Git whitespace checks passed.
+- GitHub Pages deployed the [November 30 release](https://github.com/harrisonoconnorhover/harrisonoconnorhover.github.io/actions/runs/46426290803). The live homepage, stylesheet, and résumé PDF matched the reviewed files byte for byte.
 
 ## Decisions
 
@@ -24,7 +25,7 @@ Open `index.html` in a browser. Follow Experience, Download resume (PDF), and Pr
 
 ## Remaining
 
-- Public release awaits Harrison’s approval.
+- No outstanding release steps.
 
 ## Review First
 
